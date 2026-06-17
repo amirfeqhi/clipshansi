@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>کلیپ‌شانسی</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="page">
+
+    <header class="intro">
+      <h1 class="title">کلیپ‌شانسی</h1>
+      <p class="subtitle">وقتی حوصله‌ت سر رفته، یه دکمه بزن</p>
+    </header>
+
+    <section class="action">
+      <button id="luckyBtn" class="lucky-btn" type="button">
+        <svg class="dice-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.6"/>
+          <circle cx="8" cy="8" r="1.4" fill="currentColor"/>
+          <circle cx="16" cy="8" r="1.4" fill="currentColor"/>
+          <circle cx="12" cy="12" r="1.4" fill="currentColor"/>
+          <circle cx="8" cy="16" r="1.4" fill="currentColor"/>
+          <circle cx="16" cy="16" r="1.4" fill="currentColor"/>
+        </svg>
+        <span class="btn-label">یه کلیپ شانسی بده</span>
+      </button>
+    </section>
+
+    <section class="result" id="resultArea" aria-live="polite">
+      <!-- video / loading / error states are injected here -->
+    </section>
+
+  </main>
+
+  <footer class="footnote">
+    <p>یک کلیپ تصادفی از یوتیوب، با یک کلیک</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
